@@ -148,5 +148,18 @@ booking-backend/
 
 Proyecto desarrollado por el equipo **Booking**.
 ```
-
+EQUIPO: DevCode  
+EPICA: Booking 
+DOCENTE: Indira
+INTEGRANTES:  
+1.- Alvarez Wendy Lorena  
+2.- Ayca Richard  
+3.- Beltrán Johan Marcelo
+4.- Butron Juan Adiel  
+5.- Mitma Daniel  
+6.- Montaño Diego Alejandro  
+7.- Phuro Ana Cristina  
+8.- Vargas Derick Lisander  
+9.- Zambrana Jose Jonatan  
+10.- Zurita Andy
 
